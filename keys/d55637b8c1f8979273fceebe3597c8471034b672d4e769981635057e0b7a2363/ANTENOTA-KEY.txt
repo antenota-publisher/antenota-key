@@ -1,0 +1,35 @@
+Antenota — electronic seal specimen
+
+This specimen is used to check the Antenota electronic seal in certificates
+and in record data. The seal proves that a record's details have not
+changed since the seal was placed on them. It does NOT prove that the
+specimen belongs to Antenota: that is established by comparing it with the
+places of publication listed below.
+
+Specimen (Ed25519, base64):   BUFvfXRI4m9Smrp3TeWVDx86GmdAC9rRy/Lv0hFBNWU=
+Fingerprint (SHA-256, hex):   d55637b8c1f8979273fceebe3597c8471034b672d4e769981635057e0b7a2363
+
+The fingerprint is computed over the 32 raw bytes of the specimen. The file
+antenota-key.pub is exactly those 32 bytes, so "sha256sum antenota-key.pub"
+gives the fingerprint above.
+
+Independent timestamp: Bitcoin block 977709.
+The fingerprint was sent to the OpenTimestamps calendars on 2026-11-26.
+The proven date is the time of the block itself. The date above is ours and
+is given for reference only.
+To check: put antenota-key.pub and antenota-key.pub.ots side by side and run
+"ots verify antenota-key.pub.ots" (OpenTimestamps client).
+The independent timestamp proves that the specimen already existed by the
+date of the block, and nothing more.
+
+Places where the specimen is published:
+  https://antenota.com/verify-yourself — verification and seal specimen
+  https://antenota.com/key.pem  — specimen in PEM format
+  https://antenota.com/key.pub  — specimen, 32 bytes (antenota-key.pub)
+  https://antenota.com/key.ots  — independent timestamp file
+                                  (antenota-key.pub.ots)
+
+Antenota keeps this specimen indefinitely, including after the seal is
+changed: certificates issued before the change can be checked only with it.
+If you have a copy, keep it: it is independent evidence that the specimen
+has not been swapped.
